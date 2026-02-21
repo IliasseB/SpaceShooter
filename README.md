@@ -2,8 +2,8 @@
 
 **Space Shooter** est un jeu de tir spatial à défilement vertical que j'ai pu développer en Python. Le joueur y incarne le pilote d'un vaisseau spatial dont l'objectif est de survivre le plus longtemps possible au sein d'un champ d'astéroïdes infini. Le but est de tenir le plus longtemps possible et de récolter des ressources pour améliorer ton vaisseau.
 
-![Capture du Gameplay](assets/screenshot_gameplay.jpg)
-*Aperçu du gameplay avec le système de surchauffe et les météorites.*
+![Capture du Gameplay](assets/screenshot_gameplay.jpg)  
+*Figure 1 : Aperçu du gameplay *
 
 ---
 
@@ -28,8 +28,8 @@ Trois vaisseaux totalement différents avec un gameplay unique sont disponibles:
 | **Aegis** | Un vaisseau plus lent mais qui est capable de survivre après avoir touché une météorite. | **2 Points de Vie**. |
 | **Hyperion** | Un vaisseau avec une plus grande cadence de tir et une capacité de surchauffe moindre. | **Cadence de tir élevée**. |
 
-![La Boutique](assets/screenshot_shop.jpg)
-*Interface de la boutique permettant de débloquer de nouveaux modèles.*
+![La Boutique](assets/screenshot_shop.jpg)  
+*Figure 2 : Interface de la boutique permettant de débloquer de nouveaux modèles.*
 
 ---
 
