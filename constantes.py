@@ -1,0 +1,20 @@
+import pygame
+
+# Dimensions de la fenêtre
+LARGEUR = 800
+HAUTEUR = 600
+FPS = 60
+
+# Couleurs
+NOIR = (0, 0, 0)
+BLANC = (255, 255, 255)
+VERT = (0, 255, 0)
+ROUGE = (220, 20, 60)
+ORANGE = (255, 165, 0)
+BLEU_FUTUR = (0, 191, 255)
+BLEU_ENERGIE = (0, 255, 255)
+GRIS = (100, 100, 100)
+GRIS_CLAIR = (170, 170, 170)
+JAUNE_OR = (255, 215, 0)
+VIOLET_BOUTIQUE = (148, 0, 211)
+BLEU_EQUIPE = (30, 144, 255)
